@@ -1,6 +1,6 @@
 # Welcome to the cmsc-330-docker-env wiki!
 
-### There are a variety of development tools that come together to make this environment. The different sections will explain how they work and link to various materials that will allow to you get started.
+**There are a variety of development tools that come together to make this environment. The different sections will explain how they work and link to various materials that will allow to you get started.**
 
 ## Summary: 
 * Docker - Docker enables containerization of development environments. The `Dockerfile`, under `environment/` specifies an environment build.
