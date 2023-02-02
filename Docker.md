@@ -1,0 +1,3 @@
+Docker is just diet virtual machines, change my mind.
+Thinking about it that way is good enough for this application. The [documentation](https://docs.docker.com/) (**dock**umentation? sorry.) is a good starting point for beginners.
+Basically, there is a dockerfile that depends build steps for an image. The image is like a disc image, think of the .iso file you would use to install an operating system. But, images are lighter weight and allow you to install custom dependencies.
